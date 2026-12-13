@@ -10,7 +10,7 @@ Open to AI and software engineering internships.
 
 | Project | What it is | Built with |
 |---|---|---|
-| [Souq+](https://souq-plus-sigma.vercel.app/) | A Saudi second-hand marketplace built for trust: ID-verified sellers, payment held until delivery, masked chat and an admin console. Built solo, end to end. | Vercel |
+| [Souq+](https://souq-plus-sigma.vercel.app/) | A Saudi second-hand marketplace built for trust: ID-verified sellers, payment held until delivery, masked chat and an admin console. Team of two: I shaped the idea, business model and trust features; my teammate wrote the code. | React, Vercel |
 | [CareConnect](https://github.com/RawadOsabi/careconnect) | Clinic booking system: patients book specialists, staff manage appointments from a dashboard. Team of two. | PHP, MySQL, JavaScript |
 | Water leak and theft detective *(in progress)* | An AI agent that finds leaks and spoofed sensor readings in a city water network, for Saudi Vision 2030. | Python, Bayesian networks, A*, minimax |
 
